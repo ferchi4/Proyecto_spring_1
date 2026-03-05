@@ -30,4 +30,4 @@ Estas mejoras garantizan la consistencia y confiabilidad de los datos para futur
 
 ## Cómo Ejecutar
 Clona este repositorio:
-(https://github.com/Jeduardocastel/proyecto1)
+(https://github.com/ferchi4/Proyecto_spring_1)
